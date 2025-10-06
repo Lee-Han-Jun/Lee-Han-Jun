@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+### Publications
+["A Model for Predicting Review Helpfulness Based on Semantic Relevance Between Reviews and Products"](https://www.jiisonline.org/index.php?mnu=archive&archiveId=1111&tparam=31.3.9.2025)
